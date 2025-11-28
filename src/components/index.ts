@@ -1,0 +1,11 @@
+// Export all components for easier imports
+export { Header } from './Header'
+export { Hero } from './Hero'
+export { Problem } from './Problem'
+export { HowItWorks } from './HowItWorks'
+export { Features } from './Features'
+export { DashboardPreview } from './DashboardPreview'
+export { Testimonials } from './Testimonials'
+export { Pricing } from './Pricing'
+export { FAQ } from './FAQ'
+export { Footer } from './Footer'
